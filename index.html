@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For You, My Love 💕</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Floating Hearts Background -->
+    <div class="hearts-bg" id="heartsBg"></div>
+
+    <!-- Music Toggle Button -->
+    <button class="music-toggle" id="musicToggle" title="Toggle Music">
+        <span class="music-on">🔊</span>
+        <span class="music-off">🔇</span>
+    </button>
+    <audio id="bgMusic" loop>
+        <source src="assets/music/song.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- Screen 1: Welcome -->
+    <section class="screen active" id="screen1">
+        <div class="content">
+            <h1 class="typing-text" id="welcomeText"></h1>
+            <button class="btn primary-btn" id="startBtn" style="opacity: 0; pointer-events: none;">
+                Come here 💕
+            </button>
+        </div>
+    </section>
+
+    <!-- Screen 2: The Confession -->
+    <section class="screen" id="screen2">
+        <div class="content">
+            <div class="message-card">
+                <p class="message fade-in">I know I haven't been the best lately...</p>
+                <p class="message fade-in delay-1">And I've been meaning to talk to you about it.</p>
+            </div>
+            <div class="nav-buttons">
+                <button class="btn nav-btn" data-prev="1">← Back</button>
+                <button class="btn nav-btn" data-next="3">Next →</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Screen 3: The Apology -->
+    <section class="screen" id="screen3">
+        <div class="content">
+            <div class="message-card">
+                <h2 class="section-title">I'm Sorry, Bakudi 💔</h2>
+                <p class="message fade-in">I've been so caught up with work that I forgot what matters most...</p>
+                <p class="message fade-in delay-1">You deserve all my time and attention, and I'm sorry I haven't given you that.</p>
+                <p class="message fade-in delay-2">I know it hurts when I'm not fully present, and that's not fair to you.</p>
+            </div>
+            <div class="nav-buttons">
+                <button class="btn nav-btn" data-prev="2">← Back</button>
+                <button class="btn nav-btn" data-next="4">Next →</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Screen 4: The Promise -->
+    <section class="screen" id="screen4">
+        <div class="content">
+            <div class="message-card">
+                <h2 class="section-title">I Promise To... 🤞</h2>
+                <ul class="promise-list">
+                    <li class="promise-item fade-in">Put my phone down when we're together</li>
+                    <li class="promise-item fade-in delay-1">Make more time for just us</li>
+                    <li class="promise-item fade-in delay-2">Show you how much you mean to me every day</li>
+                    <li class="promise-item fade-in delay-3">Be more present, not just physically but emotionally</li>
+                    <li class="promise-item fade-in delay-4">Prioritize you over everything else</li>
+                </ul>
+            </div>
+            <div class="nav-buttons">
+                <button class="btn nav-btn" data-prev="3">← Back</button>
+                <button class="btn nav-btn" data-next="5">Next →</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Screen 5: Why You Matter -->
+    <section class="screen" id="screen5">
+        <div class="content">
+            <div class="message-card">
+                <h2 class="section-title">Because You Are... ✨</h2>
+                <ul class="reason-list">
+                    <li class="reason-item fade-in">My peace after a long day</li>
+                    <li class="reason-item fade-in delay-1">The reason I smile randomly</li>
+                    <li class="reason-item fade-in delay-2">My favorite notification</li>
+                    <li class="reason-item fade-in delay-3">The one I want to share everything with</li>
+                    <li class="reason-item fade-in delay-4">The best part of my life</li>
+                </ul>
+            </div>
+            <div class="nav-buttons">
+                <button class="btn nav-btn" data-prev="4">← Back</button>
+                <button class="btn nav-btn" data-next="6">Next →</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Screen 6: Memory Lane -->
+    <section class="screen" id="screen6">
+        <div class="content">
+            <h2 class="section-title">Remember When... 📸</h2>
+            <div class="memory-carousel">
+                <div class="memory-card active" data-memory="0">
+                    <div class="memory-photo">
+                        <img style="object-fit:cover;" src="./assets/images/memory1.png"/>
+                    </div>
+                    <p class="memory-caption">I miss eating out with u</p>
+                    <p class="memory-note">Those were so perfect.. 💕</p>
+                </div>
+                <div class="memory-card" data-memory="1">
+                    <div class="memory-photo">
+                        <img style="object-fit:cover;" src="./assets/images/memory2.jpg"/>
+                    </div>
+                    <p class="memory-caption">Your smile!!</p>
+                    <p class="memory-note">I love it when u smile or laugh</p>
+                </div>
+                <div class="memory-card" data-memory="2">
+                    <div class="memory-photo">
+                        <img style="object-fit:cover;" src="./assets/images/memory3.jpg"/>
+                    </div>
+                    <p class="memory-caption">Every moment with u is✨</p>
+                    <p class="memory-note">You always know how to make me smile</p>
+                </div>
+            </div>
+            <div class="carousel-dots">
+                <span class="dot active" data-memory="0"></span>
+                <span class="dot" data-memory="1"></span>
+                <span class="dot" data-memory="2"></span>
+            </div>
+            <div class="nav-buttons">
+                <button class="btn nav-btn" data-prev="5">← Back</button>
+                <button class="btn nav-btn" data-next="7">Next →</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Screen 7: Heart Clicker Game -->
+    <section class="screen" id="screen7">
+        <div class="content">
+            <h2 class="section-title">Catch My Love For You! 💕</h2>
+            <p class="game-instruction">Click the hearts to collect reasons I love you!</p>
+            <div class="progress-container">
+                <div class="progress-bar" id="progressBar"></div>
+                <span class="progress-text" id="progressText">0 / 10</span>
+            </div>
+            <div class="game-area" id="gameArea"></div>
+            <div class="love-reason" id="loveReason"></div>
+            <div class="nav-buttons">
+                <button class="btn nav-btn" data-prev="6">← Back</button>
+                <button class="btn nav-btn" data-next="8" id="gameNextBtn" style="display: none;">Next →</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Screen 8: Are You Still Angry? -->
+    <section class="screen" id="screen8">
+        <div class="content">
+            <div class="message-card">
+                <h2 class="section-title">So... Are You Still Angry? 🥺</h2>
+                <div class="choice-buttons" id="angryChoice">
+                    <button class="btn choice-btn yes-btn" id="angryYes">Yes 😤</button>
+                    <button class="btn choice-btn no-btn" id="angryNo">No 🥺</button>
+                </div>
+                <div class="angry-response" id="angryResponse" style="display: none;">
+                    <img src="https://media.giphy.com/media/3o6wrvdHFbwBrUFenu/giphy.gif" alt="Sad puppy" class="sad-gif">
+                    <p class="sad-message">I'll keep trying until you forgive me, bakudi... 🥺</p>
+                    <button class="btn primary-btn" id="tryAgainBtn">Okay fine, try again</button>
+                </div>
+            </div>
+            <div class="nav-buttons">
+                <button class="btn nav-btn" data-prev="7">← Back</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Screen 9: Do You Love Me? -->
+    <section class="screen" id="screen9">
+        <div class="content">
+            <div class="message-card">
+                <h2 class="section-title">Do You Love Me? 💕</h2>
+                <div class="love-buttons">
+                    <button class="btn choice-btn love-yes" id="loveYes">Yes 💖</button>
+                    <button class="btn choice-btn love-no" id="loveNo">No 💔</button>
+                </div>
+                <p class="runaway-message" id="runawayMessage"></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Screen 10: Final Screen -->
+    <section class="screen" id="screen10">
+        <div class="content final-content">
+            <div class="final-hearts" id="finalHearts"></div>
+            <h1 class="final-title">I Love You, Mam 💕</h1>
+            <div class="final-messages">
+                <p class="final-message fade-in">Thank you for being patient with me</p>
+                <p class="final-message fade-in delay-1">Thank you for understanding</p>
+                <p class="final-message fade-in delay-2">You're stuck with me forever now 😊</p>
+                <p class="final-message fade-in delay-3">I promise to be better for you, love</p>
+            </div>
+            <button class="btn primary-btn replay-btn" id="replayBtn">Experience Again 💕</button>
+        </div>
+    </section>
+
+    <!-- Confetti Canvas -->
+    <canvas id="confettiCanvas"></canvas>
+
+    <script src="script.js"></script>
+</body>
+</html>
